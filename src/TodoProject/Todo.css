@@ -1,0 +1,105 @@
+
+body{
+  direction: rtl;
+     background-color: #10191f !important;
+     font-family: Alexandria;
+}
+
+
+.app{
+ 
+  background-color: #314a5b;
+
+  display: flex;
+ 
+  text-align: center;
+  justify-content: center;
+
+  margin-left: 10px;
+  margin-right: 10px;
+  padding: 0;
+  width: 100%;
+  margin:auto;
+
+
+}
+.TO_heder{
+/* margin-top: 0px !important; */
+  font-size: 40px !important;
+      margin-top: 0px;
+         border-bottom:#2c5b7aff 2px solid ;
+}
+.TO_heder h3{
+  margin-top: 20px;
+   opacity: 0.8;
+ 
+
+}
+.to_con,.model_con{
+
+  background-color: #10191f !important;
+}
+
+
+
+.To_add{
+
+  direction: rtl !important;
+  color: #ffffff !important;
+  margin-top: 20px;
+  margin-bottom: 20px;
+ 
+}
+.textDecorationline{
+ text-decoration: line-through;
+}
+.add_input{
+  color: white !important;
+}
+input{
+  color: white !important;
+   opacity: 0.8;
+   height: 16px !important;
+}
+.TO_list{
+  margin-top: 20px;
+}
+.TaskBox{
+  width: 100%;
+  display: flex;
+  
+  background-color: #2c5b7aff ;
+  border-radius: 20px;
+  text-align: start;
+
+}
+.Task_info{
+
+  width: 90%;
+  margin-right: 10px;
+}
+.Task_Action{
+  display: flex;
+  flex-direction: column;
+  width: 10%;
+}
+@font-face {
+    font-family:Alexandria;
+    src: url("../../public/fonts/Alexandria-Regular.ttf");
+    font-weight: normal;
+}
+@font-face {
+    font-family:Alexandria;
+    src: url("../../public/fonts/Alexandria-Bold.ttf");
+    font-weight: bold;
+}
+@font-face {
+    font-family:Alexandria;
+    src: url("../../public/fonts/Alexandria-Black.ttf");
+    font-weight: 900;
+}
+@font-face {
+    font-family:Alexandria;
+    src: url("../../public/fonts/Alexandria-Light.ttf");
+    font-weight: 200;
+}
